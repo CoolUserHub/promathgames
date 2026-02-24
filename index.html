@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pro MathGames</title>
+</head>
+<body>
+
+<h1>Pro MathGames</h1>
+<p><i>Level Up Your Math Skills</i></p>
+
+<select id="grade" onchange="setGrade()">
+<option value="1">Grade 1</option>
+<option value="2">Grade 2</option>
+<option value="3">Grade 3</option>
+<option value="4">Grade 4</option>
+<option value="5">Grade 5</option>
+</select>
+
+<p id="question">Loading...</p>
+
+<input type="number" id="answer" placeholder="Enter answer">
+<button onclick="checkAnswer()">Submit</button>
+<button onclick="resetGame()">Reset</button>
+
+<p id="feedback"></p>
+<p id="score">Score: 0</p>
+<p id="questionCount">Question: 1</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>  
